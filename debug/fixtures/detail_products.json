@@ -1,0 +1,119 @@
+{
+  "data": {
+    "products": [
+      {
+        "id": 12345678,
+        "supplierId": 10001,
+        "supplier": "Aurora Wool",
+        "description": "Демисезонное пальто из смесовой шерсти с поясом и классическим силуэтом.",
+        "salePriceU": 1599900,
+        "reviewRating": 4.8,
+        "feedbacks": 127,
+        "pics": 3,
+        "options": [
+          {
+            "name": "Состав",
+            "value": "шерсть 70%, полиэстер 30%"
+          },
+          {
+            "name": "Страна производства",
+            "value": "Россия"
+          },
+          {
+            "name": "Цвет",
+            "value": "графит"
+          }
+        ],
+        "sizes": [
+          {
+            "name": "42",
+            "stocks": [
+              {
+                "qty": 5
+              }
+            ]
+          },
+          {
+            "name": "44",
+            "stocks": [
+              {
+                "qty": 7
+              }
+            ]
+          }
+        ],
+        "totalQuantity": 12
+      },
+      {
+        "id": 22334455,
+        "supplierId": 10002,
+        "supplier": "North Line",
+        "description": "Пальто средней длины с поясом и подкладкой для прохладной погоды.",
+        "rating": 4.6,
+        "nmFeedbacks": 53,
+        "pics": 2,
+        "characteristics": {
+          "Состав": "шерсть 60%, вискоза 40%",
+          "Страна производства": "Беларусь"
+        },
+        "sizes": [
+          {
+            "origName": "44",
+            "stocks": [
+              {
+                "qty": 1
+              }
+            ]
+          },
+          {
+            "origName": "46",
+            "stocks": [
+              {
+                "qty": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 99887766,
+        "supplierId": 10003,
+        "supplier": "Urban Warm",
+        "description": "Укороченное пальто на каждый день с мягкой тканью и лаконичным кроем.",
+        "priceU": 899900,
+        "reviewRating": 4.4,
+        "feedbacks": 18,
+        "pics": 4,
+        "options": [
+          {
+            "name": "Состав",
+            "value": "полиэстер 80%, шерсть 20%"
+          },
+          {
+            "name": "Страна производства",
+            "value": "Китай"
+          }
+        ],
+        "sizes": [
+          {
+            "name": "40",
+            "stocks": [
+              {
+                "qty": 4
+              }
+            ]
+          },
+          {
+            "name": "42",
+            "stocks": [
+              {
+                "qty": 5
+              }
+            ]
+          }
+        ],
+        "totalQuantity": 9
+      }
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "data": {
+    "products": [
+      {
+        "id": 12345678,
+        "supplierId": 10001,
+        "supplier": "Aurora Wool",
+        "name": "Шерстяное пальто Aurora",
+        "salePriceU": 1599900,
+        "sizes": [
+          {
+            "name": "42",
+            "price": {
+              "product": 1599900
+            }
+          },
+          {
+            "name": "44",
+            "price": {
+              "product": 1599900
+            }
+          }
+        ],
+        "totalQuantity": 12,
+        "reviewRating": 4.8,
+        "feedbacks": 127
+      },
+      {
+        "id": 22334455,
+        "supplierId": 10002,
+        "supplier": "North Line",
+        "name": "Пальто North Line с поясом",
+        "sizes": [
+          {
+            "origName": "44",
+            "price": {
+              "product": 1299900
+            }
+          },
+          {
+            "origName": "46",
+            "price": {
+              "basic": 1349900
+            }
+          }
+        ],
+        "totalQuantity": 4,
+        "rating": 4.6,
+        "nmFeedbacks": 53
+      },
+      {
+        "id": 99887766,
+        "supplierId": 10003,
+        "supplier": "Urban Warm",
+        "name": "Пальто Urban Warm укороченное",
+        "priceU": 899900,
+        "sizes": [
+          {
+            "name": "40",
+            "price": {
+              "product": 899900
+            }
+          },
+          {
+            "name": "42",
+            "price": {
+              "product": 899900
+            }
+          }
+        ],
+        "totalQuantity": 9,
+        "nmReviewRating": 4.4,
+        "feedbacks": 18
+      }
+    ]
+  }
+}

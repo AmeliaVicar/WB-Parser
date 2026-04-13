@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+debug/*.html
+debug/*.log
+debug/*.json
+output/*.json
+output/*.csv
+output/*.xlsx
